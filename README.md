@@ -1,7 +1,7 @@
 <h1 align="center">
   Hello Folks! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
   <br>
-  I am <a href="https://github.com/Saumya-1234">Saumya </a>
+I am <a href="https://github.com/Saumya-1234">Saumya </a>
 </h1>
 
 <h3 align="center">
